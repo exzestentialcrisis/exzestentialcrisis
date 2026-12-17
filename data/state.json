@@ -1,5 +1,7 @@
 {
   "currentWord": "APPLE",
-  "guesses": [],
+  "guesses": [
+    "PLANE"
+  ],
   "date": "2026-12-17"
 }
